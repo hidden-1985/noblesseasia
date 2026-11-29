@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "https://www.noblesseasia.com/",
+      "permanent": true
+    },
+    {
+      "source": "/index_5.html",
+      "destination": "https://www.noblesseasia.com/",
+      "permanent": true
+    }
+  ]
+}
