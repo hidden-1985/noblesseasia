@@ -66,6 +66,8 @@ header.scrolled{background:rgba(3,17,30,.94);border-bottom-color:var(--line-soft
 .hero-inner{position:relative;z-index:2;padding:150px 0 100px}
 .hero h1{font-size:clamp(2.2rem,5.2vw,3.9rem);max-width:15ch;margin:22px 0 26px}
 .hero h1 em{font-style:italic;color:var(--gold-soft)}
+.it-shortcut{display:inline-block;padding-block:6px;text-underline-offset:4px}
+#tu-van-phan-mem{scroll-margin-top:110px}
 .hero p.lead{max-width:50ch;font-size:1.05rem;color:rgba(243,237,224,.8);margin-bottom:40px}
 .btn{display:inline-block;background:var(--gold);color:var(--navy);font-weight:500;letter-spacing:.06em;text-decoration:none;padding:15px 34px;border-radius:2px;transition:.25s}
 .btn:hover{background:var(--gold-soft)}
@@ -251,6 +253,9 @@ footer{background:#020B14;color:rgba(243,237,224,.65);font-size:.9rem;border-top
   .hero-art{display:none}
   .brand img{height:42px}
 }
+@media(max-width:360px){
+  .nav a.cta-mini{padding-inline:12px}
+}
 @media(prefers-reduced-motion:no-preference){
   .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
   .reveal.on{opacity:1;transform:none}
@@ -293,7 +298,7 @@ footer{background:#020B14;color:rgba(243,237,224,.65);font-size:.9rem;border-top
     <circle cx="260" cy="155" r="3" fill="#C9A24B" fill-opacity=".7"/>
   </svg>
   <div class="wrap hero-inner">
-    <span class="eyebrow">Nhượng quyền &amp; Công nghệ</span>
+    <span class="eyebrow">Nhượng quyền &amp; <a class="it-shortcut" href="#tu-van-phan-mem">Dịch vụ IT</a></span>
     <h1>Không gian <em>giải trí màn hình</em> thế hệ mới</h1>
     <p class="lead">Noblesse Asia phát triển mô hình nhượng quyền tổ hợp giải trí màn hình (screen entertainment) và cung cấp giải pháp công nghệ thông tin — nơi thể thao, trò chơi mô phỏng và công nghệ gặp nhau trong một không gian hiện đại.</p>
     <a class="btn" href="#lien-he">Hợp tác cùng chúng tôi</a>
@@ -361,7 +366,7 @@ footer{background:#020B14;color:rgba(243,237,224,.65);font-size:.9rem;border-top
           <li>Hệ thống quản lý đặt chỗ và hội viên</li>
           <li>Tư vấn chuyển đổi số cho doanh nghiệp</li>
         </ul>
-        <h4>Bạn cần phần mềm quản lý đặt chỗ và hội viên?</h4>
+        <h4 id="tu-van-phan-mem">Bạn cần phần mềm quản lý đặt chỗ và hội viên?</h4>
         <p>Khi gửi yêu cầu tư vấn, hãy cho biết cơ sở của bạn kinh doanh lĩnh vực gì, hiện nhận đặt chỗ qua kênh nào và cần quản lý thông tin hội viên hoặc lịch đặt chỗ ra sao.</p>
         <a class="btn" href="mailto:support@noblesseasia.com?subject=T%C6%B0%20v%E1%BA%A5n%20ph%E1%BA%A7n%20m%E1%BB%81m%20%C4%91%E1%BA%B7t%20ch%E1%BB%97%20v%C3%A0%20qu%E1%BA%A3n%20l%C3%BD%20h%E1%BB%99i%20vi%C3%AAn">Hỏi về phần mềm đặt chỗ</a>
       </div>
@@ -649,7 +654,7 @@ footer{background:#020B14;color:rgba(243,237,224,.65);font-size:.9rem;border-top
 
 <a class="float-contact" href="mailto:support@noblesseasia.com" aria-label="Tư vấn nhượng quyền">
   <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M3 6.5 12 13l9-6.5M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  <span>Tư vấn</span>
+  <span>Tư vấn nhượng quyền</span>
 </a>
 
 <footer>
