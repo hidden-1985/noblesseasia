@@ -1,12 +1,10 @@
-<!DOCTYPE html>
-<html lang="vi">
-<head>
+<!DOCTYPE html><html lang="vi"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Noblesse Asia — Concierge tại Việt Nam · Nhượng quyền &amp; Công nghệ</title>
 <meta name="description" content="Noblesse Asia hỗ trợ khách quốc tế từ chuyến đi đầu tiên đến cuộc sống tại Việt Nam, đồng thời phát triển nhượng quyền giải trí màn hình và giải pháp CNTT.">
-<link rel="icon" type="image/png" href="./lotus.png">
-<link rel="apple-touch-icon" href="./lotus.png">
+<link rel="icon" type="image/png" href="/lotus.png">
+<link rel="apple-touch-icon" href="/lotus.png">
 <link rel="canonical" href="https://www.noblesseasia.com/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="vi_VN">
@@ -25,8 +23,8 @@
 <meta name="twitter:image" content="https://www.noblesseasia.com/noblesse-asia-lotus.png">
 <meta name="twitter:image:alt" content="Logo và tên Noblesse Asia trên nền xanh đậm.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap&subset=vietnamese" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&amp;family=Playfair+Display:ital,wght@0,500;0,600;1,500&amp;display=swap&amp;subset=vietnamese" rel="stylesheet">
 <style>
 :root{
   --navy:#03111E;
@@ -319,12 +317,43 @@ section[id]{scroll-margin-top:85px}
 @media(max-width:740px){.service-grid,.partner-note{grid-template-columns:1fr}.partner-note{padding:24px;gap:10px}.service-grid a:nth-child(even){border-left:none;padding-left:0}.service-grid a{padding:24px 15px 24px 0}.service-grid a::after{right:0;top:20px}.hero .eyebrow{font-size:.68rem;letter-spacing:.08em}.hero .concierge-link{margin:20px 0 0;display:table}.hero-inner{padding-top:128px}}
 </style>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-</head>
+<link rel="alternate" hreflang="vi" href="https://www.noblesseasia.com/"><link rel="alternate" hreflang="ko" href="https://www.noblesseasia.com/ko/"><link rel="alternate" hreflang="en" href="https://www.noblesseasia.com/en/"><link rel="alternate" hreflang="ja" href="https://www.noblesseasia.com/ja/"><link rel="alternate" hreflang="zh-Hant" href="https://www.noblesseasia.com/tw/"><link rel="alternate" hreflang="zh-Hans" href="https://www.noblesseasia.com/zh/"><link rel="alternate" hreflang="x-default" href="https://www.noblesseasia.com/"><style>
+.nav{gap:16px;align-items:center}
+.nav .menu{gap:clamp(14px,1.55vw,24px);white-space:nowrap}
+.nav .actions{display:flex;align-items:center;gap:14px;white-space:nowrap}
+.langpick{position:relative;font:500 13px/1.3 'Be Vietnam Pro',system-ui,sans-serif;color:#fbf5ec}
+.langpick summary,.langpick a{cursor:pointer;display:flex;align-items:center;gap:10px;min-height:44px;list-style:none;text-decoration:none}
+.langpick summary::-webkit-details-marker{display:none}
+.langpick summary{border-radius:6px;padding:0 6px}
+.langpick summary::after{content:'';width:6px;height:6px;border-right:1.4px solid var(--gold);border-bottom:1.4px solid var(--gold);transform:rotate(45deg) translateY(-2px);margin:0 3px 3px 0}
+.langpick[open] summary::after{transform:rotate(225deg) translate(-1px,-2px)}
+.langpick summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.flag{display:block;background:#fff;border-radius:3px;box-shadow:0 0 0 1px #ffffff2b;overflow:hidden;flex:none}
+.langlist{position:absolute;right:0;top:calc(100% + 9px);width:198px;padding:6px;background:#0a2134;border:1px solid var(--line);border-radius:12px;box-shadow:0 18px 44px #010b17a6;max-height:calc(100dvh - 100px);overflow:auto}
+.langlist a{padding:0 12px;border-radius:6px}
+.langlist a:hover,.langlist a:focus-visible{background:#ffffff12}
+.langlist a[aria-current]{color:var(--gold-soft);background:#e8c58b10}
+.langlist a[aria-current]::after{content:"✓";margin-left:auto;color:var(--gold)}
+.langlist a:focus-visible{outline-offset:-2px}
+.hero h1 em{display:block}
+html:is(:lang(ko),:lang(zh),:lang(ja)) :is(h1,h2,h3,.eyebrow,.btn,.m-title,small){letter-spacing:normal;text-wrap:balance}
+html:lang(ko) body{word-break:keep-all;overflow-wrap:anywhere}
+html:lang(ko) :is(h1,h2,h3){font-family:"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.3}
+html:is(:lang(ko),:lang(ja),:lang(zh)) h1 em{font-style:normal}
+.hero .lead,.btn,.card h4{overflow-wrap:anywhere}
+#concierge .sec-head p{margin-top:14px}
+.hero .btn,.cta .btn,.card .btn{max-width:100%;white-space:normal;text-align:center}
+@media(max-width:1120px){.nav .menu{display:none}.nav .actions{margin-left:auto}}
+@media(max-width:740px){.nav{padding:13px clamp(12px,4vw,24px);gap:8px}.brand img{width:clamp(128px,41vw,177px)}.nav .actions{gap:8px}.nav a.cta-mini{padding:10px;letter-spacing:0;font-size:12px;line-height:1.45}.langpick summary{gap:7px;min-width:44px;padding:0 3px;justify-content:center}.langlist{right:-60px}.hero .eyebrow{letter-spacing:.05em}.hero h1{line-height:1.24}.hero-inner{padding-inline:26px}}
+@media(max-width:560px){.langpick summary span{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.langlist{position:fixed;top:76px;right:14px}.contact dl{grid-template-columns:1fr;gap:4px}.contact dt:not(:first-child){margin-top:12px}.foot-grid{overflow-wrap:anywhere}}
+@media(max-width:360px){.brand img{width:38vw}.nav .actions{gap:4px}.nav a.cta-mini{padding:9px 7px}.nav{gap:4px}.hero-inner{padding-inline:23px}}
+
+</style></head>
 <body>
 
 <header id="top-header">
   <div class="wrap nav">
-    <a class="brand" href="#"><img src="./noblesse-asia-lotus.svg" width="1000" height="320" alt="Noblesse Asia"></a>
+    <a class="brand" href="#"><img src="/noblesse-asia-lotus.svg" width="1000" height="320" alt="Noblesse Asia"></a>
     <nav class="menu" aria-label="Menu chính">
       <a href="#ve-chung-toi">Về chúng tôi</a>
       <a href="#linh-vuc">Lĩnh vực</a>
@@ -332,24 +361,33 @@ section[id]{scroll-margin-top:85px}
       <a href="#doi-ngu">Đội ngũ</a>
       <a href="#doanh-nghiep">Doanh nghiệp</a>
     </nav>
-    <a class="cta-mini" href="#lien-he">Liên hệ</a>
+    <div class="actions"><details class="langpick"><summary aria-label="Ngôn ngữ · Tiếng Việt"><svg class="flag" width="24" height="16" viewBox="0 0 48 32" aria-hidden="true" focusable="false"><rect x="0" y="0" width="48" height="32" fill="#da251d"></rect><polygon fill="#ff0" transform="translate(24 16) rotate(0)" points="0,-9.6 2.156,-2.967 9.13,-2.967 3.488,1.133 5.643,7.767 0,3.667 -5.643,7.767 -3.488,1.133 -9.13,-2.967 -2.156,-2.967"></polygon></svg><span>Tiếng Việt</span></summary><nav class="langlist" aria-label="Ngôn ngữ"><a lang="vi" hreflang="vi" href="/" aria-current="page"><svg class="flag" width="24" height="16" viewBox="0 0 48 32" aria-hidden="true" focusable="false"><rect x="0" y="0" width="48" height="32" fill="#da251d"></rect><polygon fill="#ff0" transform="translate(24 16) rotate(0)" points="0,-9.6 2.156,-2.967 9.13,-2.967 3.488,1.133 5.643,7.767 0,3.667 -5.643,7.767 -3.488,1.133 -9.13,-2.967 -2.156,-2.967"></polygon></svg>Tiếng Việt</a><a lang="ko" hreflang="ko" href="/ko/"><svg class="flag" width="24" height="16" viewBox="0 0 48 32" aria-hidden="true" focusable="false"><circle cx="24" cy="16" r="8" fill="#cd2e3a"></circle><path transform="rotate(33.69 24 16)" d="M16 16A8 8 0 0 0 32 16A4 4 0 0 0 24 16A4 4 0 0 1 16 16" fill="#0047a0"></path><g transform="translate(12 8) rotate(-56.31)"><rect x="-4" y="-2.6" width="8" height="1.25" fill="#15161c"></rect><rect x="-4" y="-0.6000000000000001" width="8" height="1.25" fill="#15161c"></rect><rect x="-4" y="1.4" width="8" height="1.25" fill="#15161c"></rect></g><g transform="translate(36 24) rotate(-56.31)"><rect x="-4" y="-2.6" width="3.55" height="1.25" fill="#15161c"></rect><rect x="0.45" y="-2.6" width="3.55" height="1.25" fill="#15161c"></rect><rect x="-4" y="-0.6000000000000001" width="3.55" height="1.25" fill="#15161c"></rect><rect x="0.45" y="-0.6000000000000001" width="3.55" height="1.25" fill="#15161c"></rect><rect x="-4" y="1.4" width="3.55" height="1.25" fill="#15161c"></rect><rect x="0.45" y="1.4" width="3.55" height="1.25" fill="#15161c"></rect></g><g transform="translate(36 8) rotate(56.31)"><rect x="-4" y="-2.6" width="3.55" height="1.25" fill="#15161c"></rect><rect x="0.45" y="-2.6" width="3.55" height="1.25" fill="#15161c"></rect><rect x="-4" y="-0.6000000000000001" width="8" height="1.25" fill="#15161c"></rect><rect x="-4" y="1.4" width="3.55" height="1.25" fill="#15161c"></rect><rect x="0.45" y="1.4" width="3.55" height="1.25" fill="#15161c"></rect></g><g transform="translate(12 24) rotate(56.31)"><rect x="-4" y="-2.6" width="8" height="1.25" fill="#15161c"></rect><rect x="-4" y="-0.6000000000000001" width="3.55" height="1.25" fill="#15161c"></rect><rect x="0.45" y="-0.6000000000000001" width="3.55" height="1.25" fill="#15161c"></rect><rect x="-4" y="1.4" width="8" height="1.25" fill="#15161c"></rect></g></svg>한국어</a><a lang="en" hreflang="en" href="/en/"><svg class="flag" width="24" height="16" viewBox="0 0 48 32" aria-hidden="true" focusable="false"><rect x="0" y="0" width="48" height="2.4615384615384617" fill="#b31942"></rect><rect x="0" y="4.923076923076923" width="48" height="2.4615384615384617" fill="#b31942"></rect><rect x="0" y="9.846153846153847" width="48" height="2.4615384615384617" fill="#b31942"></rect><rect x="0" y="14.76923076923077" width="48" height="2.4615384615384617" fill="#b31942"></rect><rect x="0" y="19.692307692307693" width="48" height="2.4615384615384617" fill="#b31942"></rect><rect x="0" y="24.615384615384617" width="48" height="2.4615384615384617" fill="#b31942"></rect><rect x="0" y="29.53846153846154" width="48" height="2.4615384615384617" fill="#b31942"></rect><rect x="0" y="0" width="21" height="17.23076923076923" fill="#0a3161"></rect><circle cx="1.75" cy="1.72" r="0.62" fill="#fff"></circle><circle cx="5.25" cy="1.72" r="0.62" fill="#fff"></circle><circle cx="8.75" cy="1.72" r="0.62" fill="#fff"></circle><circle cx="12.25" cy="1.72" r="0.62" fill="#fff"></circle><circle cx="15.75" cy="1.72" r="0.62" fill="#fff"></circle><circle cx="19.25" cy="1.72" r="0.62" fill="#fff"></circle><circle cx="3.5" cy="3.44" r="0.62" fill="#fff"></circle><circle cx="7" cy="3.44" r="0.62" fill="#fff"></circle><circle cx="10.5" cy="3.44" r="0.62" fill="#fff"></circle><circle cx="14" cy="3.44" r="0.62" fill="#fff"></circle><circle cx="17.5" cy="3.44" r="0.62" fill="#fff"></circle><circle cx="1.75" cy="5.16" r="0.62" fill="#fff"></circle><circle cx="5.25" cy="5.16" r="0.62" fill="#fff"></circle><circle cx="8.75" cy="5.16" r="0.62" fill="#fff"></circle><circle cx="12.25" cy="5.16" r="0.62" fill="#fff"></circle><circle cx="15.75" cy="5.16" r="0.62" fill="#fff"></circle><circle cx="19.25" cy="5.16" r="0.62" fill="#fff"></circle><circle cx="3.5" cy="6.88" r="0.62" fill="#fff"></circle><circle cx="7" cy="6.88" r="0.62" fill="#fff"></circle><circle cx="10.5" cy="6.88" r="0.62" fill="#fff"></circle><circle cx="14" cy="6.88" r="0.62" fill="#fff"></circle><circle cx="17.5" cy="6.88" r="0.62" fill="#fff"></circle><circle cx="1.75" cy="8.6" r="0.62" fill="#fff"></circle><circle cx="5.25" cy="8.6" r="0.62" fill="#fff"></circle><circle cx="8.75" cy="8.6" r="0.62" fill="#fff"></circle><circle cx="12.25" cy="8.6" r="0.62" fill="#fff"></circle><circle cx="15.75" cy="8.6" r="0.62" fill="#fff"></circle><circle cx="19.25" cy="8.6" r="0.62" fill="#fff"></circle><circle cx="3.5" cy="10.32" r="0.62" fill="#fff"></circle><circle cx="7" cy="10.32" r="0.62" fill="#fff"></circle><circle cx="10.5" cy="10.32" r="0.62" fill="#fff"></circle><circle cx="14" cy="10.32" r="0.62" fill="#fff"></circle><circle cx="17.5" cy="10.32" r="0.62" fill="#fff"></circle><circle cx="1.75" cy="12.04" r="0.62" fill="#fff"></circle><circle cx="5.25" cy="12.04" r="0.62" fill="#fff"></circle><circle cx="8.75" cy="12.04" r="0.62" fill="#fff"></circle><circle cx="12.25" cy="12.04" r="0.62" fill="#fff"></circle><circle cx="15.75" cy="12.04" r="0.62" fill="#fff"></circle><circle cx="19.25" cy="12.04" r="0.62" fill="#fff"></circle><circle cx="3.5" cy="13.76" r="0.62" fill="#fff"></circle><circle cx="7" cy="13.76" r="0.62" fill="#fff"></circle><circle cx="10.5" cy="13.76" r="0.62" fill="#fff"></circle><circle cx="14" cy="13.76" r="0.62" fill="#fff"></circle><circle cx="17.5" cy="13.76" r="0.62" fill="#fff"></circle><circle cx="1.75" cy="15.48" r="0.62" fill="#fff"></circle><circle cx="5.25" cy="15.48" r="0.62" fill="#fff"></circle><circle cx="8.75" cy="15.48" r="0.62" fill="#fff"></circle><circle cx="12.25" cy="15.48" r="0.62" fill="#fff"></circle><circle cx="15.75" cy="15.48" r="0.62" fill="#fff"></circle><circle cx="19.25" cy="15.48" r="0.62" fill="#fff"></circle></svg>English</a><a lang="ja" hreflang="ja" href="/ja/"><svg class="flag" width="24" height="16" viewBox="0 0 48 32" aria-hidden="true" focusable="false"><circle cx="24" cy="16" r="9.6" fill="#bc002d"></circle></svg>日本語</a><a lang="zh-Hant" hreflang="zh-Hant" href="/tw/"><svg class="flag" width="24" height="16" viewBox="0 0 48 32" aria-hidden="true" focusable="false"><rect x="0" y="0" width="48" height="32" fill="#ed2529"></rect><rect x="0" y="0" width="24" height="16" fill="#022587"></rect><path fill="#fff" d="M12 2 10.9 4.77H13.1Z" transform="rotate(0 12 8)"></path><path fill="#fff" d="M12 2 10.9 4.77H13.1Z" transform="rotate(30 12 8)"></path><path fill="#fff" d="M12 2 10.9 4.77H13.1Z" transform="rotate(60 12 8)"></path><path fill="#fff" d="M12 2 10.9 4.77H13.1Z" transform="rotate(90 12 8)"></path><path fill="#fff" d="M12 2 10.9 4.77H13.1Z" transform="rotate(120 12 8)"></path><path fill="#fff" d="M12 2 10.9 4.77H13.1Z" transform="rotate(150 12 8)"></path><path fill="#fff" d="M12 2 10.9 4.77H13.1Z" transform="rotate(180 12 8)"></path><path fill="#fff" d="M12 2 10.9 4.77H13.1Z" transform="rotate(210 12 8)"></path><path fill="#fff" d="M12 2 10.9 4.77H13.1Z" transform="rotate(240 12 8)"></path><path fill="#fff" d="M12 2 10.9 4.77H13.1Z" transform="rotate(270 12 8)"></path><path fill="#fff" d="M12 2 10.9 4.77H13.1Z" transform="rotate(300 12 8)"></path><path fill="#fff" d="M12 2 10.9 4.77H13.1Z" transform="rotate(330 12 8)"></path><circle cx="12" cy="8" r="2.95" fill="#fff"></circle></svg>繁體中文</a><a lang="zh-Hans" hreflang="zh-Hans" href="/zh/"><svg class="flag" width="24" height="16" viewBox="0 0 48 32" aria-hidden="true" focusable="false"><rect x="0" y="0" width="48" height="32" fill="#de2910"></rect><polygon fill="#ffde00" transform="translate(8 8) rotate(0)" points="0,-4.8 1.078,-1.483 4.565,-1.483 1.744,0.567 2.821,3.883 0,1.834 -2.821,3.883 -1.744,0.567 -4.565,-1.483 -1.078,-1.483"></polygon><polygon fill="#ffde00" transform="translate(16 3.2) rotate(239.03624346792648)" points="0,-1.6 0.359,-0.494 1.522,-0.494 0.581,0.189 0.94,1.294 0,0.611 -0.94,1.294 -0.581,0.189 -1.522,-0.494 -0.359,-0.494"></polygon><polygon fill="#ffde00" transform="translate(19.2 6.4) rotate(261.86989764584405)" points="0,-1.6 0.359,-0.494 1.522,-0.494 0.581,0.189 0.94,1.294 0,0.611 -0.94,1.294 -0.581,0.189 -1.522,-0.494 -0.359,-0.494"></polygon><polygon fill="#ffde00" transform="translate(19.2 11.2) rotate(-74.05460409907718)" points="0,-1.6 0.359,-0.494 1.522,-0.494 0.581,0.189 0.94,1.294 0,0.611 -0.94,1.294 -0.581,0.189 -1.522,-0.494 -0.359,-0.494"></polygon><polygon fill="#ffde00" transform="translate(16 14.4) rotate(-51.34019174590992)" points="0,-1.6 0.359,-0.494 1.522,-0.494 0.581,0.189 0.94,1.294 0,0.611 -0.94,1.294 -0.581,0.189 -1.522,-0.494 -0.359,-0.494"></polygon></svg>简体中文</a></nav></details><a class="cta-mini" href="#lien-he">Liên hệ</a></div>
   </div>
-</header>
+</header><script>(()=>{const picker=document.querySelector('.langpick'),links=picker.querySelectorAll('a');
+ const sections=[...document.querySelectorAll('section[id],.ceo[id]')];
+ const update=()=>{let id='';if(scrollY>150){const visible=sections.filter(e=>e.getBoundingClientRect().top<innerHeight*.54&&e.getBoundingClientRect().bottom>85);id=visible.at(-1)?.id||''}
+ for(const a of links)a.hash=id};
+ picker.addEventListener('toggle',()=>{if(picker.open)update()});
+ document.addEventListener('click',e=>{if(!picker.contains(e.target))picker.open=false});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&picker.open){picker.open=false;picker.querySelector('summary').focus()}});
+ picker.addEventListener('focusout',e=>{if(e.relatedTarget&&!picker.contains(e.relatedTarget))picker.open=false});
+ addEventListener('pageshow',()=>{picker.open=false});
+ })();</script>
 
 <!-- HERO -->
 <div class="hero">
   <span class="frame" aria-hidden="true"></span>
   <svg class="hero-art" viewBox="0 0 520 420" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <rect x="60" y="40" width="400" height="230" rx="6" stroke="#e8c58b" stroke-opacity=".55"/>
-    <rect x="78" y="58" width="364" height="194" rx="3" stroke="#e8c58b" stroke-opacity=".28"/>
-    <path d="M78 252 C 170 140, 330 140, 442 200" stroke="#E3CE9A" stroke-opacity=".5" stroke-dasharray="2 7"/>
-    <circle cx="442" cy="200" r="7" stroke="#e8c58b" stroke-opacity=".8"/>
-    <circle cx="442" cy="200" r="2.5" fill="#e8c58b"/>
-    <path d="M150 310 L 200 270 M 200 270 L 260 300 M 260 300 L 320 270" stroke="#e8c58b" stroke-opacity=".35"/>
-    <line x1="60" y1="310" x2="460" y2="310" stroke="#e8c58b" stroke-opacity=".4"/>
-    <line x1="120" y1="350" x2="400" y2="350" stroke="#e8c58b" stroke-opacity=".2"/>
-    <circle cx="260" cy="155" r="52" stroke="#e8c58b" stroke-opacity=".3"/>
-    <path class="petals" opacity=".92" d="M260 133Q244 154 260 173Q276 154 260 133M222 146Q231 171 255 173Q246 147 222 146M298 146Q289 171 265 173Q274 147 298 146Z"/>
+    <rect x="60" y="40" width="400" height="230" rx="6" stroke="#e8c58b" stroke-opacity=".55"></rect>
+    <rect x="78" y="58" width="364" height="194" rx="3" stroke="#e8c58b" stroke-opacity=".28"></rect>
+    <path d="M78 252 C 170 140, 330 140, 442 200" stroke="#E3CE9A" stroke-opacity=".5" stroke-dasharray="2 7"></path>
+    <circle cx="442" cy="200" r="7" stroke="#e8c58b" stroke-opacity=".8"></circle>
+    <circle cx="442" cy="200" r="2.5" fill="#e8c58b"></circle>
+    <path d="M150 310 L 200 270 M 200 270 L 260 300 M 260 300 L 320 270" stroke="#e8c58b" stroke-opacity=".35"></path>
+    <line x1="60" y1="310" x2="460" y2="310" stroke="#e8c58b" stroke-opacity=".4"></line>
+    <line x1="120" y1="350" x2="400" y2="350" stroke="#e8c58b" stroke-opacity=".2"></line>
+    <circle cx="260" cy="155" r="52" stroke="#e8c58b" stroke-opacity=".3"></circle>
+    <path class="petals" opacity=".92" d="M260 133Q244 154 260 173Q276 154 260 133M222 146Q231 171 255 173Q246 147 222 146M298 146Q289 171 265 173Q274 147 298 146Z"></path>
   </svg>
   <div class="wrap hero-inner">
     <span class="eyebrow"><a class="it-shortcut" href="#concierge">Concierge</a> · Nhượng quyền · <a class="it-shortcut" href="#dich-vu-it">Dịch vụ IT</a></span>
@@ -433,26 +471,26 @@ section[id]{scroll-margin-top:85px}
     <div class="sec-head reveal">
       <span class="eyebrow">Concierge · Việt Nam</span>
       <h2 id="concierge-heading">Từ ngày đầu đặt chân đến khi an cư</h2>
-      <p lang="ko">베트남을 찾는 여행객부터 현지에 정착하는 외국인까지, 노블레스아시아의 컨시어지 팀이 함께합니다.</p>
+      <p>Đội ngũ concierge của Noblesse Asia hỗ trợ khách quốc tế trong những chuyến đi ngắn ngày cũng như khi chuyển đến Việt Nam sinh sống.</p>
     </div>
     <div class="service-grid">
       <a class="reveal" href="https://9saigon.com/vi">
-        <small>Ban ngày <span lang="ko">여행과 이동</span></small>
+        <small>Ban ngày </small>
         <h3>9SAIGON</h3>
         <p>Lên lịch đón tại sân bay, chọn sân golf và tìm quán ăn gần nơi lưu trú.</p>
       </a>
       <a class="reveal" href="https://19saigon.com/vi">
-        <small>Buổi tối <span lang="ko">저녁 모임과 예약</span></small>
+        <small>Buổi tối </small>
         <h3>19SAIGON</h3>
         <p>Chọn điểm hẹn cho buổi tối, tìm hiểu chi phí và hỏi chỗ trống theo số khách.</p>
       </a>
       <a class="reveal" href="https://xixresidences.com/?lang=vi">
-        <small>Lưu trú <span lang="ko">단기 숙박과 월 임대</span></small>
+        <small>Lưu trú </small>
         <h3>XIX Residences</h3>
         <p>Tìm căn hộ cho kỳ nghỉ ngắn ngày hoặc thuê theo tháng, phù hợp với khu vực và ngân sách của bạn.</p>
       </a>
       <a class="reveal" href="https://thuthiemresidents.com/?lang=vi">
-        <small>Cộng đồng <span lang="ko">투티엠 입주민 커뮤니티</span></small>
+        <small>Cộng đồng </small>
         <h3>Thu Thiem Residents Club</h3>
         <p>Kết nối với cộng đồng cư dân Thủ Thiêm và khám phá các quyền lợi dành cho hội viên.</p>
       </a>
@@ -460,7 +498,7 @@ section[id]{scroll-margin-top:85px}
     <div class="partner-note reveal">
       <div><span class="eyebrow">Đối tác công nghệ</span><h3>HiddenLabs <em>×</em> Noblesse Asia</h3></div>
       <div><p>HiddenLabs, đối tác của chúng tôi tại Hàn Quốc, phát triển các giải pháp trí tuệ nhân tạo (AI) và cung cấp công nghệ từ Hàn Quốc. Hai bên cùng điều chỉnh các giải pháp này theo nhu cầu của khách hàng và điều kiện vận hành tại Việt Nam.</p>
-      <p lang="ko">한국 히든랩스는 AI 솔루션을 개발하고 한국의 기술을 제공합니다. 노블레스아시아는 베트남 현장에서 파악한 고객의 요구를 바탕으로 히든랩스와 함께 서비스를 개선합니다.</p></div>
+      </div>
     </div>
   </div>
 </section>
@@ -475,32 +513,32 @@ section[id]{scroll-margin-top:85px}
     <div class="tiles">
       <div class="tile reveal">
         <svg viewBox="0 0 120 90" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <rect x="10" y="8" width="100" height="58" rx="4" stroke="#C9A24B" stroke-opacity=".8"/>
-          <path d="M18 60 C 40 26, 80 26, 102 46" stroke="#E3CE9A" stroke-opacity=".7" stroke-dasharray="2 5"/>
-          <circle cx="102" cy="46" r="4" stroke="#C9A24B"/>
-          <line x1="30" y1="78" x2="90" y2="78" stroke="#C9A24B" stroke-opacity=".5"/>
+          <rect x="10" y="8" width="100" height="58" rx="4" stroke="#C9A24B" stroke-opacity=".8"></rect>
+          <path d="M18 60 C 40 26, 80 26, 102 46" stroke="#E3CE9A" stroke-opacity=".7" stroke-dasharray="2 5"></path>
+          <circle cx="102" cy="46" r="4" stroke="#C9A24B"></circle>
+          <line x1="30" y1="78" x2="90" y2="78" stroke="#C9A24B" stroke-opacity=".5"></line>
         </svg>
         <h3>Thể thao màn hình</h3>
         <p>Bóng đá, golf và nhiều môn thể thao mô phỏng với cảm biến chính xác — trải nghiệm vận động sống động ngay trong nhà.</p>
       </div>
       <div class="tile reveal">
         <svg viewBox="0 0 120 90" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <path d="M35 30 h50 a18 18 0 0 1 18 18 l3 14 a9 9 0 0 1 -15 8 l-10 -10 h-42 l-10 10 a9 9 0 0 1 -15 -8 l3 -14 a18 18 0 0 1 18 -18 z" stroke="#C9A24B" stroke-opacity=".8"/>
-          <line x1="46" y1="42" x2="46" y2="54" stroke="#C9A24B"/>
-          <line x1="40" y1="48" x2="52" y2="48" stroke="#C9A24B"/>
-          <circle cx="76" cy="44" r="2.6" fill="#E3CE9A"/>
-          <circle cx="84" cy="52" r="2.6" fill="#E3CE9A"/>
+          <path d="M35 30 h50 a18 18 0 0 1 18 18 l3 14 a9 9 0 0 1 -15 8 l-10 -10 h-42 l-10 10 a9 9 0 0 1 -15 -8 l3 -14 a18 18 0 0 1 18 -18 z" stroke="#C9A24B" stroke-opacity=".8"></path>
+          <line x1="46" y1="42" x2="46" y2="54" stroke="#C9A24B"></line>
+          <line x1="40" y1="48" x2="52" y2="48" stroke="#C9A24B"></line>
+          <circle cx="76" cy="44" r="2.6" fill="#E3CE9A"></circle>
+          <circle cx="84" cy="52" r="2.6" fill="#E3CE9A"></circle>
         </svg>
         <h3>Trò chơi mô phỏng &amp; console</h3>
         <p>Không gian chơi game màn hình lớn, hướng tới kết nối với các nền tảng console để đa dạng hóa nội dung giải trí.</p>
       </div>
       <div class="tile reveal">
         <svg viewBox="0 0 120 90" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <circle cx="45" cy="34" r="10" stroke="#C9A24B" stroke-opacity=".8"/>
-          <circle cx="75" cy="34" r="10" stroke="#C9A24B" stroke-opacity=".8"/>
-          <path d="M28 70 a17 17 0 0 1 34 0" stroke="#C9A24B" stroke-opacity=".8"/>
-          <path d="M58 70 a17 17 0 0 1 34 0" stroke="#C9A24B" stroke-opacity=".8"/>
-          <path d="M60 12 l2.6 5.4 6 .8 -4.4 4.2 1.1 5.9 -5.3 -2.8 -5.3 2.8 1.1 -5.9 -4.4 -4.2 6 -.8 z" stroke="#E3CE9A" stroke-opacity=".7"/>
+          <circle cx="45" cy="34" r="10" stroke="#C9A24B" stroke-opacity=".8"></circle>
+          <circle cx="75" cy="34" r="10" stroke="#C9A24B" stroke-opacity=".8"></circle>
+          <path d="M28 70 a17 17 0 0 1 34 0" stroke="#C9A24B" stroke-opacity=".8"></path>
+          <path d="M58 70 a17 17 0 0 1 34 0" stroke="#C9A24B" stroke-opacity=".8"></path>
+          <path d="M60 12 l2.6 5.4 6 .8 -4.4 4.2 1.1 5.9 -5.3 -2.8 -5.3 2.8 1.1 -5.9 -4.4 -4.2 6 -.8 z" stroke="#E3CE9A" stroke-opacity=".7"></path>
         </svg>
         <h3>Không gian cộng đồng</h3>
         <p>Điểm hẹn của gia đình, bạn bè và doanh nghiệp — tổ chức sự kiện, giải đấu và hoạt động gắn kết đội nhóm.</p>
@@ -548,16 +586,16 @@ section[id]{scroll-margin-top:85px}
     </div>
     <div class="vision-art reveal" aria-hidden="true">
       <svg viewBox="0 0 380 300" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect x="40" y="20" width="300" height="170" rx="6" stroke="#C9A24B" stroke-opacity=".6"/>
-        <rect x="54" y="34" width="272" height="142" rx="3" stroke="#C9A24B" stroke-opacity=".25"/>
-        <path d="M54 176 C 130 80, 250 80, 326 140" stroke="#E3CE9A" stroke-opacity=".5" stroke-dasharray="2 6"/>
-        <circle cx="326" cy="140" r="5" stroke="#C9A24B"/>
-        <line x1="190" y1="190" x2="190" y2="218" stroke="#C9A24B" stroke-opacity=".6"/>
-        <path d="M150 232 h80 a26 26 0 0 1 26 26 l4 18 a12 12 0 0 1 -20 11 l-14 -14 h-72 l-14 14 a12 12 0 0 1 -20 -11 l4 -18 a26 26 0 0 1 26 -26 z" stroke="#C9A24B" stroke-opacity=".85"/>
-        <line x1="166" y1="248" x2="166" y2="266" stroke="#C9A24B"/>
-        <line x1="157" y1="257" x2="175" y2="257" stroke="#C9A24B"/>
-        <circle cx="216" cy="252" r="3.4" fill="#E3CE9A"/>
-        <circle cx="228" cy="263" r="3.4" fill="#E3CE9A"/>
+        <rect x="40" y="20" width="300" height="170" rx="6" stroke="#C9A24B" stroke-opacity=".6"></rect>
+        <rect x="54" y="34" width="272" height="142" rx="3" stroke="#C9A24B" stroke-opacity=".25"></rect>
+        <path d="M54 176 C 130 80, 250 80, 326 140" stroke="#E3CE9A" stroke-opacity=".5" stroke-dasharray="2 6"></path>
+        <circle cx="326" cy="140" r="5" stroke="#C9A24B"></circle>
+        <line x1="190" y1="190" x2="190" y2="218" stroke="#C9A24B" stroke-opacity=".6"></line>
+        <path d="M150 232 h80 a26 26 0 0 1 26 26 l4 18 a12 12 0 0 1 -20 11 l-14 -14 h-72 l-14 14 a12 12 0 0 1 -20 -11 l4 -18 a26 26 0 0 1 26 -26 z" stroke="#C9A24B" stroke-opacity=".85"></path>
+        <line x1="166" y1="248" x2="166" y2="266" stroke="#C9A24B"></line>
+        <line x1="157" y1="257" x2="175" y2="257" stroke="#C9A24B"></line>
+        <circle cx="216" cy="252" r="3.4" fill="#E3CE9A"></circle>
+        <circle cx="228" cy="263" r="3.4" fill="#E3CE9A"></circle>
       </svg>
     </div>
   </div>
@@ -582,7 +620,7 @@ section[id]{scroll-margin-top:85px}
 <section class="ceo" id="ceo">
   <div class="wrap ceo-grid">
     <div class="ceo-photo reveal">
-      <img src="./le-duc-anh.webp" alt="Le Duc Anh" width="1122" height="1402" loading="lazy" decoding="async">
+      <img src="/le-duc-anh.webp" alt="Le Duc Anh" width="1122" height="1402" loading="lazy" decoding="async">
     </div>
     <div class="reveal">
       <span class="eyebrow">Lời chào từ CEO</span>
@@ -602,12 +640,12 @@ section[id]{scroll-margin-top:85px}
     </div>
     <div class="team-grid">
       <div class="member reveal">
-        <img src="./le-duc-anh.webp" alt="Le Duc Anh" width="1122" height="1402" loading="lazy" decoding="async">
+        <img src="/le-duc-anh.webp" alt="Le Duc Anh" width="1122" height="1402" loading="lazy" decoding="async">
         <div class="m-name">Le Duc Anh</div>
         <div class="m-title">Chief Executive Officer</div>
       </div>
       <div class="member reveal">
-        <img src="./duyen-19saigon.webp" alt="Duyên" width="1122" height="1402" loading="lazy" decoding="async">
+        <img src="/duyen-19saigon.webp" alt="Duyên" width="1122" height="1402" loading="lazy" decoding="async">
         <div class="m-name">Duyên</div>
         <div class="m-title">Dẫn chương trình · 19SAIGON</div>
       </div>
@@ -732,36 +770,36 @@ section[id]{scroll-margin-top:85px}
         <dd><a href="https://www.noblesseasia.com">www.noblesseasia.com</a></dd>
       </dl>
       <div class="map reveal">
-        <iframe src="https://maps.google.com/maps?q=Vincom%20Center%2072%20Le%20Thanh%20Ton%20Ho%20Chi%20Minh&t=&z=16&ie=UTF8&iwloc=&output=embed" title="Bản đồ — Noblesse Asia, Vincom Center" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <iframe src="https://maps.google.com/maps?q=Vincom%20Center%2072%20Le%20Thanh%20Ton%20Ho%20Chi%20Minh&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed&amp;hl=vi" title="Bản đồ — Noblesse Asia, Vincom Center" loading="lazy" allowfullscreen="" referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
     </div>
     <section class="card reveal" id="ho-tro-19saigon" aria-labelledby="ho-tro-19saigon-title">
       <h3 id="ho-tro-19saigon-title">Liên hệ đội ngũ concierge</h3>
-      <p>Theo <a href="https://19th-saigon.com/vi/legal/terms">điều khoản của 19 Saigon</a>, Noblesse Asia được ủy quyền tiếp nhận yêu cầu đặt chỗ và hỗ trợ khách hàng qua tài khoản Zalo chính thức của 19 Saigon. Để hỏi còn chỗ hay không, hãy gửi ngày, giờ và số khách cho 19 Saigon qua Zalo.</p>
+      <p><a href="https://19th-saigon.com/vi/legal/terms">Điều khoản của 19SAIGON</a><br>Noblesse Asia được ủy quyền tiếp nhận yêu cầu đặt chỗ và hỗ trợ khách hàng qua tài khoản Zalo chính thức của 19SAIGON. Để hỏi về tình trạng còn chỗ, vui lòng gửi ngày, giờ và số khách.</p>
       <p id="saigon-booking-follow-up">
-        <a href="https://zalo.me/194887553799664645">Nhắn qua Zalo chính thức của 19 Saigon <span aria-hidden="true">·</span> <span lang="ko">19사이공 공식 Zalo로 문의</span></a><br>
-        <span lang="ko">이미 견적 문의를 보냈다면, 접수 완료 화면의 ‘문의 참조’ 번호로 진행 상황을 확인하세요.</span>
+        <a href="https://zalo.me/194887553799664645">Nhắn qua Zalo chính thức của 19 Saigon  </a><br>
+        <span>Nếu đã gửi yêu cầu báo giá, bạn có thể dùng mã tham chiếu trên màn hình xác nhận để kiểm tra tiến độ.</span>
       </p>
-      <div lang="ko">
-        <h4>베트남 여행과 체류 상담</h4>
-        <p>방문 도시와 일정, 인원, 필요한 서비스를 알려 주세요. 공항 이동부터 모임 장소 예약, 장기 체류를 위한 숙소까지 현지 팀이 안내해 드립니다.</p>
-        <a class="btn" href="https://19th-saigon.com/fast?lang=ko&amp;utm_source=noblesseasia&amp;utm_medium=referral&amp;utm_campaign=20261205_booking_noblesse_group6_ko&amp;utm_content=group6_ko#inquiry-form">한국어로 예약 문의하기</a>
-        <p><a id="saigon-corporate-golf" href="https://19th-saigon.com/corporate?lang=ko&amp;utm_medium=referral&amp;utm_campaign=20261205_corporate&amp;utm_content=golf_transfer_ko#corporate-inquiry">법인 골프·공항 차량 견적 요청</a></p>
-        <p>골프장 왕복 차량을 문의할 때 일행 인원과 골프백·캐리어 수를 함께 알려 주시면, 상담에서 좌석 배치와 배차 가능 여부를 확인해 드립니다.</p>
+      <div>
+        <h4>Tư vấn chuyến đi và lưu trú tại Việt Nam</h4>
+        <p>Hãy cho chúng tôi biết thành phố, lịch trình, số khách và dịch vụ bạn cần. Đội ngũ địa phương sẽ hỗ trợ từ việc đón tại sân bay, đặt chỗ cho buổi gặp mặt đến tìm căn hộ dài hạn.</p>
+        <a class="btn" href="https://19th-saigon.com/fast?lang=ko&amp;utm_source=noblesseasia&amp;utm_medium=referral&amp;utm_campaign=20261205_booking_noblesse_group6_ko&amp;utm_content=group6_ko#inquiry-form">Hỏi về đặt chỗ bằng tiếng Hàn</a>
+        <p><a id="saigon-corporate-golf" href="https://19th-saigon.com/corporate?lang=ko&amp;utm_medium=referral&amp;utm_campaign=20261205_corporate&amp;utm_content=golf_transfer_ko#corporate-inquiry">Yêu cầu báo giá cho doanh nghiệp về golf và xe sân bay</a></p>
+        <p>Khi đặt xe đi sân golf, vui lòng cho biết số khách, túi golf và vali để chúng tôi kiểm tra chỗ ngồi và xe phù hợp.</p>
       </div>
     </section>
   </div>
 </section>
 
 <a class="float-contact" href="mailto:support@noblesseasia.com" aria-label="Tư vấn nhượng quyền">
-  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M3 6.5 12 13l9-6.5M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M3 6.5 12 13l9-6.5M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
   <span>Tư vấn nhượng quyền</span>
 </a>
 
 <footer>
   <div class="wrap foot-grid">
     <div class="foot-brand">
-      <div class="foot-logo"><img src="./noblesse-asia-lotus.svg" width="1000" height="320" alt="Noblesse Asia"></div>
+      <div class="foot-logo"><img src="/noblesse-asia-lotus.svg" width="1000" height="320" alt="Noblesse Asia"></div>
       <p>Dịch vụ concierge cho khách quốc tế tại Việt Nam, nhượng quyền giải trí màn hình và giải pháp công nghệ.</p>
     </div>
     <div class="foot-col">
@@ -794,16 +832,17 @@ section[id]{scroll-margin-top:85px}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script>
 // ── 베트남 확장 계획 지도 ──
-const vnmap = L.map('vnmap', {scrollWheelZoom:false, zoomControl:true}).setView([15.8, 107.0], 5);
+const vnmap = L.map('vnmap', {scrollWheelZoom:false, zoomControl:false}).setView([15.8, 107.0], 5);
+L.control.zoom({"zoomInTitle":"Phóng to","zoomOutTitle":"Thu nhỏ"}).addTo(vnmap);
 L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
   attribution: '&copy; OpenStreetMap &copy; CARTO', maxZoom: 12, minZoom: 4
 }).addTo(vnmap);
 const cities = [
-  ['Hà Nội', 21.0278, 105.8342],
-  ['Đà Nẵng', 16.0544, 108.2022],
-  ['Nha Trang', 12.2388, 109.1967],
-  ['TP. Hồ Chí Minh', 10.7769, 106.7009],
-  ['Cần Thơ', 10.0452, 105.7469]
+  ["Hà Nội", 21.0278, 105.8342],
+  ["Đà Nẵng", 16.0544, 108.2022],
+  ["Nha Trang", 12.2388, 109.1967],
+  ["TP. Hồ Chí Minh", 10.7769, 106.7009],
+  ["Cần Thơ", 10.0452, 105.7469]
 ];
 cities.forEach(([name, lat, lng]) => {
   L.circleMarker([lat, lng], {radius:8, color:'#C9A24B', weight:2, fillColor:'#C9A24B', fillOpacity:.55})
@@ -817,5 +856,6 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 const hd=document.getElementById('top-header');
 addEventListener('scroll',()=>hd.classList.toggle('scrolled',scrollY>40),{passive:true});
 </script>
-</body>
-</html>
+
+
+</body></html>
