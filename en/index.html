@@ -110,13 +110,24 @@ section{padding:96px 0}
 /* ── Mạng lưới ──────────────────────── */
 .network{background:var(--navy)}
 .net-desc{max-width:62ch;font-size:1.02rem;color:rgba(243,237,224,.88);margin-top:-18px;margin-bottom:36px}
-#vnmap{height:480px;border:1px solid var(--line-soft);border-radius:2px;background:var(--navy-2)}
-#vnmap .leaflet-control-attribution{background:rgba(3,17,30,.7);color:rgba(243,237,224,.5);font-size:.62rem}
-#vnmap .leaflet-control-attribution a{color:rgba(227,206,154,.7)}
-.city-label{background:rgba(3,17,30,.9);border:1px solid var(--line);color:var(--ivory);font-family:'Be Vietnam Pro',sans-serif;font-size:.78rem;letter-spacing:.03em;padding:3px 9px;border-radius:2px;box-shadow:none}
-.city-label::before{display:none}
-.net-cities{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-.net-cities span{border:1px solid var(--line);color:var(--gold-soft);font-size:.82rem;letter-spacing:.08em;padding:7px 16px;border-radius:999px}
+#vnmap{height:480px;position:relative;overflow:hidden;border:1px solid var(--line);border-radius:6px;background:radial-gradient(ellipse at center,#10344d,#041523);isolation:isolate}
+.vn-layer{position:absolute;top:50%;left:50%;height:100%;aspect-ratio:10/3;transform:translate(-50%,-50%);user-select:none;pointer-events:none}
+#vnmap .vn-layer img{position:absolute;width:100%;height:100%;max-width:none;inset:0}
+.vn-city{position:absolute;width:0;height:0;display:block}
+.vn-city:before{content:"";position:absolute;top:-6px;left:-6px;width:12px;height:12px;background:#ffd68a;border:2px solid #122233;box-sizing:border-box;border-radius:50%;box-shadow:0 0 0 4px #ffdd9338}
+.vn-city span{position:absolute;top:0;transform:translateY(-50%);left:13px;white-space:nowrap;font:600 14px/1.3 system-ui,sans-serif;background:#051625f2;color:#fff4df;border:1px solid #e8c58b99;padding:5px 9px;border-radius:5px;box-shadow:0 2px 7px #03111e55}
+.vn-city.west span{left:auto;right:13px}
+.vn-city.active span{background:#f0d8b1;color:#051625}
+.vn-tools:not([hidden]){position:absolute;display:grid;left:12px;top:12px;gap:4px}
+.vn-tools button,.net-cities button{background:#051625ed;color:var(--gold-soft);border:1px solid var(--line);border-radius:5px;cursor:pointer;min-height:40px;font:inherit}
+.vn-tools button{width:40px;font:22px/1 system-ui}
+.vn-tools button:disabled{opacity:.55;cursor:default}
+.vn-tools button:focus-visible,.net-cities button:focus-visible{outline:2px solid ivory;outline-offset:2px}
+#vnmap small{position:absolute;bottom:0;right:0;background:#051625dc;color:#cccac1;padding:3px 8px;font:10px/1.5 system-ui}
+.net-cities{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
+.net-cities button,.net-cities span{border:1px solid var(--line);color:var(--gold-soft);font-size:.875rem;padding:7px 16px;border-radius:999px}
+.net-cities button:hover,.net-cities button[aria-pressed=true]{background:var(--gold-soft);color:var(--navy)}
+@media(max-width:480px){.vn-city span{font-size:12px;padding:4px 6px}.vn-tools:not([hidden]){left:6px;top:6px}.net-cities button{padding:6px 12px}}
 
 /* ── CEO ────────────────────────────── */
 .ceo{background:var(--navy)}
@@ -316,7 +327,7 @@ section[id]{scroll-margin-top:85px}
 #ho-tro-19saigon p+p,#ho-tro-19saigon .btn+p{margin-top:16px}
 @media(max-width:740px){.service-grid,.partner-note{grid-template-columns:1fr}.partner-note{padding:24px;gap:10px}.service-grid a:nth-child(even){border-left:none;padding-left:0}.service-grid a{padding:24px 15px 24px 0}.service-grid a::after{right:0;top:20px}.hero .eyebrow{font-size:.68rem;letter-spacing:.08em}.hero .concierge-link{margin:20px 0 0;display:table}.hero-inner{padding-top:128px}}
 </style>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+
 <link rel="alternate" hreflang="vi" href="https://www.noblesseasia.com/"><link rel="alternate" hreflang="ko" href="https://www.noblesseasia.com/ko/"><link rel="alternate" hreflang="en" href="https://www.noblesseasia.com/en/"><link rel="alternate" hreflang="ja" href="https://www.noblesseasia.com/ja/"><link rel="alternate" hreflang="zh-Hant" href="https://www.noblesseasia.com/tw/"><link rel="alternate" hreflang="zh-Hans" href="https://www.noblesseasia.com/zh/"><link rel="alternate" hreflang="x-default" href="https://www.noblesseasia.com/"><style>
 .nav{gap:16px;align-items:center}
 .nav .menu{gap:clamp(14px,1.55vw,24px);white-space:nowrap}
@@ -609,8 +620,23 @@ html:is(:lang(ko),:lang(ja),:lang(zh)) h1 em{font-style:normal}
       <h2>Reaching Vietnam's major cities</h2>
     </div>
     <p class="net-desc reveal">Noblesse Asia aims to bring screen entertainment venues to key cities across Vietnam — starting in Ho Chi Minh City and expanding to Hanoi, Da Nang, Nha Trang and other major cities.</p>
-    <div id="vnmap" aria-label="Map of cities planned for expansion"></div>
-    <div class="net-cities reveal">
+    <div id="vnmap" role="group" aria-label="Map of cities planned for expansion">
+      <div class="vn-layer">
+        <img src="/network-v1.svg" width="1600" height="480" alt="" draggable="false" decoding="async">
+        <span class="vn-city east" style="left:49.0013%;top:23.8135%"><span>Hanoi</span></span>
+        <span class="vn-city east" style="left:52.5533%;top:49.7167%"><span>Da Nang</span></span>
+        <span class="vn-city west" style="left:54.0451%;top:69.5896%"><span>Nha Trang</span></span>
+        <span class="vn-city east" style="left:50.3014%;top:77.2036%"><span>Ho Chi Minh City</span></span>
+        <span class="vn-city west" style="left:48.8703%;top:81.0146%"><span>Can Tho</span></span>
+      </div>
+      <div class="vn-tools" hidden>
+        <button type="button" aria-label="Zoom in" title="Zoom in">+</button>
+        <button type="button" aria-label="Zoom out" title="Zoom out">−</button>
+        <button type="button" aria-label="Reset view" title="Reset view">↺</button>
+      </div>
+      <small>© Noblesse Asia · Natural Earth</small>
+    </div>
+    <div class="net-cities">
       <span>Hanoi</span><span>Da Nang</span><span>Nha Trang</span><span>Ho Chi Minh City</span><span>Can Tho</span>
     </div>
   </div>
@@ -829,27 +855,7 @@ html:is(:lang(ko),:lang(ja),:lang(zh)) h1 em{font-style:normal}
   </div>
 </footer>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
-<script>
-// ── 베트남 확장 계획 지도 ──
-const vnmap = L.map('vnmap', {scrollWheelZoom:false, zoomControl:false}).setView([15.8, 107.0], 5);
-L.control.zoom({"zoomInTitle":"Zoom in","zoomOutTitle":"Zoom out"}).addTo(vnmap);
-L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
-  attribution: '&copy; OpenStreetMap &copy; CARTO', maxZoom: 12, minZoom: 4
-}).addTo(vnmap);
-const cities = [
-  ["Hanoi", 21.0278, 105.8342],
-  ["Da Nang", 16.0544, 108.2022],
-  ["Nha Trang", 12.2388, 109.1967],
-  ["Ho Chi Minh City", 10.7769, 106.7009],
-  ["Can Tho", 10.0452, 105.7469]
-];
-cities.forEach(([name, lat, lng]) => {
-  L.circleMarker([lat, lng], {radius:8, color:'#C9A24B', weight:2, fillColor:'#C9A24B', fillOpacity:.55})
-    .addTo(vnmap)
-    .bindTooltip(name, {permanent:true, direction:'right', offset:[10,0], className:'city-label'});
-});
-</script>
+<script defer src="/network-v1.js"></script>
 <script>
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.15});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
